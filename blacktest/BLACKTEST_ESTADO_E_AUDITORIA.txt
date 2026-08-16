@@ -1,0 +1,5 @@
+BLACKTEST — PONTUAÇÃO 11–14 PÓS-15
+
+O aplicativo usa SharedPreferences e SQLite próprios para preservar TXT, repetidas, perímetro e jogo gerado.
+A auditoria mede a primeira premiação 11/12/13/14 no período seguinte a cada resultado histórico de 15 dezenas.
+Não compartilha estado com Lotofácil Fotocópia nem Lotofácil 2 Ciclos.

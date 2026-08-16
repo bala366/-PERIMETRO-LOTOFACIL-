@@ -1,0 +1,12 @@
+LOTOFÁCIL FOTOCÓPIA PONTUAÇÃO 11–14 — TESTES E REGRAS
+
+[OK] APK independente: não sobrescreve os anteriores.
+[OK] Estado próprio e banco SQLite próprio.
+[OK] Campo REPETIDAS editável.
+[OK] Leitura histórica do período APÓS cada 15.
+[OK] Primeira premiação detectada pode ser 11, 12, 13 ou 14.
+[OK] Distância/perímetro gravados e usados na média geral.
+[OK] Dois últimos ciclos fechados analisados separadamente.
+[OK] Soma, primos, Fibonacci, ímpares e atrasos preservados.
+[OK] 11–14 permitidos no padrão; 15 recente rejeitado.
+[OK] PDF de desempenho e volante PDF.

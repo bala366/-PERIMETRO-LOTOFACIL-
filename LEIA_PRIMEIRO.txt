@@ -1,0 +1,10 @@
+LOTOFÁCIL FOTOCÓPIA — PONTUAÇÃO 11 A 14 PÓS-15
+
+Aplicativo INDEPENDENTE dos anteriores. Possui applicationId, SQLite e estado próprios.
+
+REGRA NOVA:
+Para cada resultado histórico de 15 dezenas, o motor olha o PERÍODO SEGUINTE e procura a primeira premiação de 11, 12, 13 ou 14 pontos. Grava pontuação, distância, perímetro e assinatura no SQLite. Depois calcula médias gerais e dos dois últimos ciclos fechados.
+
+Mantém: campo de repetidas, soma, primos, Fibonacci, ímpares, ciclos/atrasos, blacktest, progresso, auditoria, backtest, PDF de desempenho e volante PDF.
+
+Estrutura da raiz permanece pequena. Workflow NÃO vai dentro do ZIP; deve ser criado manualmente no GitHub.
